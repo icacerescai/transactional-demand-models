@@ -10,7 +10,7 @@ authors:
   - family-names: "Richer"
     given-names: "Luis"
 license: MIT
-repository-code: "https://github.com/icaceresc/transactional-demand-models"
+repository-code: "https://github.com/icacerescai/transactional-demand-models"
 keywords:
   - demand forecasting
   - transactional data

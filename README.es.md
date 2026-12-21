@@ -56,7 +56,7 @@ Requisito: [uv](https://docs.astral.sh/uv/). uv instala Python 3.12 y las versio
 [`uv.lock`](uv.lock).
 
 ```bash
-git clone https://github.com/icaceresc/transactional-demand-models.git
+git clone https://github.com/icacerescai/transactional-demand-models.git
 cd transactional-demand-models
 uv sync                                         # crea .venv desde uv.lock
 uv run python scripts/make_synthetic_data.py    # datos sintéticos en Dataset/
@@ -89,7 +89,7 @@ docs/figures/             figura del README e imagen para redes
 
 Ver la entrada BibTeX en el [README en inglés](README.md#citation) o [`CITATION.cff`](CITATION.cff).
 La tesis que continúa este trabajo, con validación fuera de muestra (MASE) y SARIMA, está en
-[hybrid-demand-forecasting](https://github.com/icaceresc/hybrid-demand-forecasting).
+[hybrid-demand-forecasting](https://github.com/icacerescai/hybrid-demand-forecasting).
 
 ## Licencia
 

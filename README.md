@@ -55,7 +55,7 @@ Requirements: [uv](https://docs.astral.sh/uv/). uv installs Python 3.12 and the 
 [`uv.lock`](uv.lock).
 
 ```bash
-git clone https://github.com/icaceresc/transactional-demand-models.git
+git clone https://github.com/icacerescai/transactional-demand-models.git
 cd transactional-demand-models
 uv sync                                         # create .venv from uv.lock
 uv run python scripts/make_synthetic_data.py    # synthetic data in Dataset/
@@ -98,7 +98,7 @@ docs/figures/             README figure and social preview
 
 Affiliations: Universidad Paraguayo Alemana; SRH University. Machine-readable metadata:
 [`CITATION.cff`](CITATION.cff). The follow-up thesis, with out-of-sample validation (MASE) and SARIMA,
-is in [hybrid-demand-forecasting](https://github.com/icaceresc/hybrid-demand-forecasting).
+is in [hybrid-demand-forecasting](https://github.com/icacerescai/hybrid-demand-forecasting).
 
 ## License
 
